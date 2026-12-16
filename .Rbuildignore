@@ -2,3 +2,13 @@
 ^\.Rproj\.user$
 ^\.positai$
 ^\.claude$
+^AGENTS\.md$
+^CLAUDE\.md$
+^SKILL\.md$
+^REFERENCE\.md$
+^llms\.txt$
+^dev$
+^LICENSE\.md$
+^\.github$
+^test_scripts$
+^CITATION\.cff$
